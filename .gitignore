@@ -1,0 +1,6 @@
+.venv
+data/
+.direnv/
+__pycache__/
+stats/visualize.R
+*.pyc
